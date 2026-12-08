@@ -238,5 +238,197 @@
     "tone": "violet",
     "role": "author",
     "creator": "John Berger"
+  },
+  {
+    "title": "Soft City",
+    "type": "book",
+    "month": "October 2026",
+    "tone": "charcoal",
+    "role": "author",
+    "creator": "Hariton Pushwagner"
+  },
+  {
+    "title": "Pather Panchali",
+    "type": "movie",
+    "month": "October 2026",
+    "tone": "gold",
+    "role": "director",
+    "creator": "Satyajit Ray"
+  },
+  {
+    "title": "Carrie",
+    "type": "movie",
+    "month": "October 2026",
+    "tone": "red",
+    "role": "director",
+    "creator": "Brian De Palma"
+  },
+  {
+    "title": "What's Up, Doc?",
+    "type": "movie",
+    "month": "October 2026",
+    "tone": "aqua",
+    "role": "director",
+    "creator": "Peter Bogdanovich"
+  },
+  {
+    "title": "Salvador",
+    "type": "book",
+    "month": "October 2026",
+    "tone": "orange",
+    "role": "author",
+    "creator": "Joan Didion"
+  },
+  {
+    "title": "Primetime",
+    "type": "movie",
+    "month": "October 2026",
+    "tone": "blue",
+    "role": "director",
+    "creator": "Lance Oppenheim"
+  },
+  {
+    "title": "Heat",
+    "type": "movie",
+    "month": "October 2026",
+    "tone": "teal",
+    "role": "director",
+    "creator": "Michael Mann"
+  },
+  {
+    "title": "Dr. Strangelove",
+    "type": "movie",
+    "month": "October 2026",
+    "tone": "black",
+    "role": "director",
+    "creator": "Stanley Kubrick"
+  },
+  {
+    "title": "The Devils",
+    "type": "movie",
+    "month": "November 2026",
+    "tone": "violet",
+    "role": "director",
+    "creator": "Ken Russell"
+  },
+  {
+    "title": "Wise Blood",
+    "type": "book",
+    "month": "November 2026",
+    "tone": "green",
+    "role": "author",
+    "creator": "Flannery O'Connor"
+  },
+  {
+    "title": "How to Lose a Guy in 10 Days",
+    "type": "movie",
+    "month": "November 2026",
+    "tone": "pink",
+    "role": "director",
+    "creator": "Donald Petrie"
+  },
+  {
+    "title": "Boogie Nights",
+    "type": "movie",
+    "month": "November 2026",
+    "tone": "gold",
+    "role": "director",
+    "creator": "Paul Thomas Anderson"
+  },
+  {
+    "title": "Videodrome",
+    "type": "movie",
+    "month": "November 2026",
+    "tone": "coral",
+    "role": "director",
+    "creator": "David Cronenberg"
+  },
+  {
+    "title": "American Hustle",
+    "type": "movie",
+    "month": "November 2026",
+    "tone": "blue",
+    "role": "director",
+    "creator": "David O. Russell"
+  },
+  {
+    "title": "You Can See Everything",
+    "type": "movie",
+    "month": "November 2026",
+    "tone": "teal",
+    "role": "directors",
+    "creator": "Nathan Fielder & Lance Oppenheim"
+  },
+  {
+    "title": "Frankenstein",
+    "type": "book",
+    "month": "November 2026",
+    "tone": "sky",
+    "role": "author",
+    "creator": "Mary Shelley"
+  },
+  {
+    "title": "American Gangster",
+    "type": "movie",
+    "month": "November 2026",
+    "tone": "charcoal",
+    "role": "director",
+    "creator": "Ridley Scott"
+  },
+  {
+    "title": "Mulholland Drive",
+    "type": "movie",
+    "month": "November 2026",
+    "tone": "red",
+    "role": "director",
+    "creator": "David Lynch"
+  },
+  {
+    "title": "The Hunger Games",
+    "type": "movie",
+    "month": "November 2026",
+    "tone": "orange",
+    "role": "director",
+    "creator": "Gary Ross"
+  },
+  {
+    "title": "Vertigo",
+    "type": "movie",
+    "month": "December 2026",
+    "tone": "green",
+    "role": "director",
+    "creator": "Alfred Hitchcock"
+  },
+  {
+    "title": "Tenet",
+    "type": "movie",
+    "month": "December 2026",
+    "tone": "black",
+    "role": "director",
+    "creator": "Christopher Nolan"
+  },
+  {
+    "title": "Shutter Island",
+    "type": "movie",
+    "month": "December 2026",
+    "tone": "violet",
+    "role": "director",
+    "creator": "Martin Scorsese"
+  },
+  {
+    "title": "Good Will Hunting",
+    "type": "movie",
+    "month": "December 2026",
+    "tone": "aqua",
+    "role": "director",
+    "creator": "Gus Van Sant"
+  },
+  {
+    "title": "Dunkirk",
+    "type": "movie",
+    "month": "December 2026",
+    "tone": "blue",
+    "role": "director",
+    "creator": "Christopher Nolan"
   }
 ]

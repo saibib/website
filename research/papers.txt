@@ -6,3 +6,6 @@ https://www.catalyzex.com/paper/efficient-counterfactual-reasoning-in-problog
 
 DeepSWIP: Quotient-WMC Counterfactuals for Neural Probabilistic Logic Programs
 https://arxiv.org/abs/2606.20526
+
+Is Pluralistic Alignment Pluralistic? (No)
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7698899
